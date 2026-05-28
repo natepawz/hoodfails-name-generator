@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi</title>
+    <style>
+        body { font-family: "Courier New", Courier, monospace; text-align: center; padding-top: 200px; background: #fff; color: #000;}
+        h1 { font-weight: normal; }
+        button { padding: 24px 600px; font-size: 24px; cursor: pointer; background: #000; border: none; border-radius: 5px; color: #fff; font-weight: normal; font-family: "Courier New", Courier, monospace;}
+        button:hover { background: #000; }
+        #result { margin-top: 30px; font-size: 32px; font-weight: normal; color: #000000; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+
+    <h1>Hoodfails Name Generator v1</h1>
+    <button onclick="generateName()">HoodGenerate</button>
+    <div id="result">Hoodname</div>
+
+    <p style="margin-top: 245px; font-size: 18px; color: #000;">created by @Natepawz</p>
+
+    <script>
+        const nouns = ["johnbogor", "cheese", "bug", "poop", "sign", "car", "honda_civic", "cat", "british.shorthair", "tree", "jonathan", "doritos", "archangel", "bidet", "scoop", "kanyewest", "stucco", "plywood", "french.bread", "tornado", "furry", "mrbeast", "death", "demetrios", "apple", "toys", "burger"];
+        const propernouns = ["burgerking", "GTA", "papersplease", "mcdonalds", "beamng", "RCT2", "roblox", "minecraft", "callofduty", "internetexplorer", "johnapple", "juniormints", "popeyeschicken", "justcause3", "geometrydash"];
+        const verbs = ["kill", "demolish", "smooch", "love", "eat", "scoop", "vaporize", "steal", "injure", "wage_war", "slide", "color", "find", "spook", "lookat", "playwith", "smileat", "explode", "splat"];
+        const adjectives = ["cool", "incredulous", "bad", "terrible", "spooky", "scary", "attractive", "disgusting", "normal", "charred", "small", "humongous", "dead", "tall", "insightful", "exploding", "lethal", "glitchy", "dangerous", "hood", "evil"]
+        const places = ["newjersey", "losangeles", "dubai", "indonesia", "bosnia", "serbia", "ottawa", "irvine", "seattle", "ouagadougou", "south_sudan", "jakarta", "namibia", "france", "dublin", "berlin", "saudi_arabia", "mexico"]
+        const departments = ["finance", "education", "transport", "services", "tourism", "police", "safety", "utilities", "health", "justice", "crime", "research", "labs", "psychology", "demolition", "construction", "planning", "technology"]
+        const names = ["michael", "john", "dylan", "megan", "nate", "toby", "anthony", "matthew", "natalie", "amelia", "darla", "rosie", "james", "kyle", "christopher", "richard", "lauren", "makayla", "gene", "jerry", "justin", "heather", "benjamin", "expunged", "douglas", "jayveon", "patricebergeron"]
+
+        function generateName() {
+            const sn = nouns[Math.floor(Math.random() * nouns.length)];
+            const pn = propernouns[Math.floor(Math.random() * propernouns.length)];
+            const sv = verbs[Math.floor(Math.random() * verbs.length)];
+            const sj = adjectives[Math.floor(Math.random() * adjectives.length)];
+            const sp = places[Math.floor(Math.random() * places.length)];
+            const sd = departments[Math.floor(Math.random() * departments.length)];
+            const na = names[Math.floor(Math.random() * names.length)];
+            const nametype = Math.floor(Math.random() * 9) + 1;
+            
+            let finalName = "";
+
+            if (nametype === 1) {
+                finalName = sn + "hoodfails" + (Math.floor(Math.random() * 46) + 1990)
+            } else if (nametype === 2) {
+                finalName = pn + "funniest.moments" + (Math.floor(Math.random() * 46) + 1990)
+            } else if (nametype === 3) {
+                finalName = sn + "bidet"
+            } else if (nametype === 4) {
+                finalName = "walkemdown.and" + sv + "_his" + sn
+            } else if (nametype === 5) {
+                finalName = sj + sn + (Math.floor(Math.random() * 10000000))
+            } else if (nametype === 6) {
+                finalName = sp + ".hood" + sd
+            } else if (nametype === 7) {
+                finalName = na + ".feels"
+            } else if (nametype === 8) {
+                finalName = "bidness_mogul_" + sn + "stan"
+            } else if (nametype === 9) {
+                finalName = sp + "grimreaper"
+            } 
+ 
+            document.getElementById("result").innerText = finalName;
+        }
+    </script>
+</body>
+</html>
